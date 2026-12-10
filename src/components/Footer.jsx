@@ -164,18 +164,33 @@ export default function Footer() {
           </p>
           <div className="flex items-center gap-4 font-mono text-xs">
             <a
-              href="/privacy-policy.html"
+              href="/privacy.html"
               className="text-slate-500 transition-colors hover:text-blue-700"
             >
               Privacy Policy
             </a>
             <a
-              href="/terms-and-conditions.html"
+              href="/terms.html"
               className="text-slate-500 transition-colors hover:text-blue-700"
             >
               Terms &amp; Conditions
             </a>
+            <a
+              href="/privacy-policy.html"
+              className="text-slate-500 transition-colors hover:text-blue-700"
+            >
+              Game Privacy
+            </a>
+            <a
+              href="/terms-and-conditions.html"
+              className="text-slate-500 transition-colors hover:text-blue-700"
+            >
+              Game Terms
+            </a>
           </div>
+          <p className="font-mono text-xs text-slate-400">
+            Built with React, Tailwind &amp; Framer Motion.
+          </p>
         </div>
       </div>
     </footer>
