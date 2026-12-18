@@ -162,7 +162,7 @@ export default function Footer() {
           <p className="text-center font-mono text-xs text-slate-500">
             © {year} Abdul Saboor. All rights reserved.
           </p>
-          <div className="flex items-center gap-4 font-mono text-xs">
+          <div className="flex flex-wrap items-center justify-center gap-4 font-mono text-xs">
             <a
               href="/privacy.html"
               className="text-slate-500 transition-colors hover:text-blue-700"
@@ -186,6 +186,18 @@ export default function Footer() {
               className="text-slate-500 transition-colors hover:text-blue-700"
             >
               Game Terms
+            </a>
+            <a
+              href="./arrow-escape-privacy-policy.html"
+              className="text-slate-500 transition-colors hover:text-blue-700"
+            >
+              Arrow Escape Privacy
+            </a>
+            <a
+              href="./arrow-escape-terms-and-conditions.html"
+              className="text-slate-500 transition-colors hover:text-blue-700"
+            >
+              Arrow Escape Terms
             </a>
           </div>
           <p className="font-mono text-xs text-slate-400">
