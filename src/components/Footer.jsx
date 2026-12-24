@@ -199,6 +199,18 @@ export default function Footer() {
             >
               Arrow Escape Terms
             </a>
+            <a
+              href="./cozy-sort-privacy-policy.html"
+              className="text-slate-500 transition-colors hover:text-blue-700"
+            >
+              Cozy Sort Privacy Policy
+            </a>
+            <a
+              href="./cozy-sort-terms-and-conditions.html"
+              className="text-slate-500 transition-colors hover:text-blue-700"
+            >
+              Cozy Sort Terms &amp; Conditions
+            </a>
           </div>
           <p className="font-mono text-xs text-slate-400">
             Built with React, Tailwind &amp; Framer Motion.
