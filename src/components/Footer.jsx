@@ -211,6 +211,18 @@ export default function Footer() {
             >
               Cozy Sort Terms &amp; Conditions
             </a>
+            <a
+              href="./water-sort-privacy-policy.html"
+              className="text-slate-500 transition-colors hover:text-blue-700"
+            >
+              Water Sort Puzzle Privacy Policy
+            </a>
+            <a
+              href="./water-sort-terms-and-conditions.html"
+              className="text-slate-500 transition-colors hover:text-blue-700"
+            >
+              Water Sort Puzzle Terms &amp; Conditions
+            </a>
           </div>
           <p className="font-mono text-xs text-slate-400">
             Built with React, Tailwind &amp; Framer Motion.
